@@ -1,0 +1,10 @@
+{
+  "omega_range": [
+    0.0,
+    300.0
+  ],
+  "boxes": 25495,
+  "Dtilde_margin_greater_than": 0.06851539158999183,
+  "Etilde1_margin_greater_than": 0.005283173424002878,
+  "seconds": 3.6
+}

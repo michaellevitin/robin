@@ -1,0 +1,21 @@
+{
+  "one_dimensional": {
+    "D": {
+      "cells": 198,
+      "margin_greater_than": 0.0011886148393500408
+    },
+    "E6": {
+      "cells": 190,
+      "margin_greater_than": 0.0006153403948770402
+    },
+    "E1": {
+      "cells": 686,
+      "margin_greater_than": 0.0006985044440135927
+    }
+  },
+  "compact_range": {
+    "boxes": 1011,
+    "margin_greater_than": 0.0031569115211683746
+  },
+  "seconds": 0.5
+}

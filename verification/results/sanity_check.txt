@@ -1,0 +1,2 @@
+largest relative deviation from finite differences: 9.910530949091286e-06
+sampled minima of Dtilde, Etilde_1: 0.8020385250333908 0.8658275339093604
