@@ -1,0 +1,1 @@
+PASS: 819 cubes, 6552 vertex tests, minimum scaled pivot 1957598.
